@@ -1,16 +1,16 @@
 {
   "format": 1,
-  "version": "2026.12.06",
-  "publishedAt": "2026-12-06T01:09:05Z",
-  "mirroredAt": "2026-12-06T10:29:58.839Z",
-  "release": "https://github.com/ClippingHunter/clippinghunter-files/releases/tag/ytdlp-2026.12.06",
-  "officialRelease": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.06",
+  "version": "2026.12.12",
+  "publishedAt": "2026-12-13T00:16:44Z",
+  "mirroredAt": "2026-12-13T16:06:26.840Z",
+  "release": "https://github.com/ClippingHunter/clippinghunter-files/releases/tag/ytdlp-2026.12.12",
+  "officialRelease": "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.12.12",
   "signingKey": "AC0CBBE6848D6A873464AF4E57CF65933B5A7581",
   "exe": {
     "name": "yt-dlp.exe",
-    "bytes": 23634477,
-    "sha256": "ac8abef21e2c2a6a341cff7969b05497aad40390b22beb5ab1bd1cdcf8792df5",
-    "url": "https://github.com/ClippingHunter/clippinghunter-files/releases/download/ytdlp-2026.12.06/yt-dlp.exe",
-    "officialUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe"
+    "bytes": 23676803,
+    "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+    "url": "https://github.com/ClippingHunter/clippinghunter-files/releases/download/ytdlp-2026.12.12/yt-dlp.exe",
+    "officialUrl": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp.exe"
   }
 }
